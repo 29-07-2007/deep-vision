@@ -1,0 +1,662 @@
+[
+  {
+    "id": "72587387-a4b2-47ab-8f84-94853a77035c",
+    "module": "enhancement",
+    "fileName": "image 2.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 71.3
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 70.9
+      },
+      "edge": {
+        "before": 100,
+        "after": 40.8
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 100
+      },
+      "accuracy": {
+        "before": 74,
+        "after": 59.1
+      },
+      "confidence": {
+        "before": 53.8,
+        "after": 70.7
+      }
+    },
+    "objectCount": null,
+    "overallAccuracy": 59.1,
+    "confidence": 70.7,
+    "durationMs": 3501,
+    "timestamp": "2026-08-05T13:58:35.702Z"
+  },
+  {
+    "id": "01e19e98-77ff-4999-813a-540027d978a7",
+    "module": "classification",
+    "fileName": "image 2.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 63.4
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 69.1
+      },
+      "edge": {
+        "before": 100,
+        "after": 10.9
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 100
+      },
+      "accuracy": {
+        "before": 93,
+        "after": 93
+      },
+      "confidence": {
+        "before": 93,
+        "after": 93
+      }
+    },
+    "objectCount": 14,
+    "overallAccuracy": 93,
+    "confidence": 93,
+    "durationMs": 844,
+    "timestamp": "2026-07-20T05:07:33.781Z"
+  },
+  {
+    "id": "e7a6911b-6d6d-4fa6-9f46-794998486e85",
+    "module": "segmentation",
+    "fileName": "image 2.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 63.5
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 62
+      },
+      "edge": {
+        "before": 100,
+        "after": 47.6
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 71.1
+      },
+      "accuracy": {
+        "before": 74,
+        "after": 57.2
+      },
+      "confidence": {
+        "before": 53.8,
+        "after": 85.8
+      }
+    },
+    "objectCount": null,
+    "overallAccuracy": 57.2,
+    "confidence": 85.8,
+    "durationMs": 696,
+    "timestamp": "2026-07-20T05:07:18.057Z"
+  },
+  {
+    "id": "1207dbdd-1707-4e6f-9402-7f5c3837c593",
+    "module": "annotation",
+    "fileName": "fish.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 189
+    },
+    "metrics": {
+      "quality": {
+        "before": 62,
+        "after": 63.7
+      },
+      "noise": {
+        "before": 82.6,
+        "after": 76.1
+      },
+      "contrast": {
+        "before": 25.2,
+        "after": 45
+      },
+      "edge": {
+        "before": 100,
+        "after": 90.1
+      },
+      "sharpness": {
+        "before": 40.2,
+        "after": 43.7
+      },
+      "accuracy": {
+        "before": 77.2,
+        "after": 74.3
+      },
+      "confidence": {
+        "before": 57.4,
+        "after": 72
+      }
+    },
+    "objectCount": 7,
+    "overallAccuracy": 74.3,
+    "confidence": 72,
+    "durationMs": 736,
+    "timestamp": "2026-07-20T05:07:00.611Z"
+  },
+  {
+    "id": "e9ddb981-1935-42d1-a7fd-31d6b3b6b797",
+    "module": "enhancement",
+    "fileName": "fish.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 189
+    },
+    "metrics": {
+      "quality": {
+        "before": 62,
+        "after": 67.7
+      },
+      "noise": {
+        "before": 82.6,
+        "after": 76.1
+      },
+      "contrast": {
+        "before": 25.2,
+        "after": 62.4
+      },
+      "edge": {
+        "before": 100,
+        "after": 54.5
+      },
+      "sharpness": {
+        "before": 40.2,
+        "after": 77.9
+      },
+      "accuracy": {
+        "before": 77.2,
+        "after": 62.4
+      },
+      "confidence": {
+        "before": 57.4,
+        "after": 86.4
+      }
+    },
+    "objectCount": null,
+    "overallAccuracy": 62.4,
+    "confidence": 86.4,
+    "durationMs": 1046,
+    "timestamp": "2026-07-20T04:33:36.625Z"
+  },
+  {
+    "id": "539814ea-9264-4259-a0df-adf8046aa528",
+    "module": "classification",
+    "fileName": "image 2.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 63.4
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 69.1
+      },
+      "edge": {
+        "before": 100,
+        "after": 10.9
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 100
+      },
+      "accuracy": {
+        "before": 93,
+        "after": 93
+      },
+      "confidence": {
+        "before": 93,
+        "after": 93
+      }
+    },
+    "objectCount": 14,
+    "overallAccuracy": 93,
+    "confidence": 93,
+    "durationMs": 452,
+    "timestamp": "2026-07-20T04:25:55.013Z"
+  },
+  {
+    "id": "984a55dc-07e8-42dc-9cf5-c5a6e8820c25",
+    "module": "segmentation",
+    "fileName": "image 2.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 63.5
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 62
+      },
+      "edge": {
+        "before": 100,
+        "after": 47.6
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 71.1
+      },
+      "accuracy": {
+        "before": 74,
+        "after": 57.2
+      },
+      "confidence": {
+        "before": 53.8,
+        "after": 85.8
+      }
+    },
+    "objectCount": null,
+    "overallAccuracy": 57.2,
+    "confidence": 85.8,
+    "durationMs": 338,
+    "timestamp": "2026-07-20T04:25:34.400Z"
+  },
+  {
+    "id": "c2a528df-d7ab-4963-90a1-635d87c612a3",
+    "module": "annotation",
+    "fileName": "image 2.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 60.9
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 64.3
+      },
+      "edge": {
+        "before": 100,
+        "after": 79.4
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 26.6
+      },
+      "accuracy": {
+        "before": 74,
+        "after": 68.3
+      },
+      "confidence": {
+        "before": 53.8,
+        "after": 71.2
+      }
+    },
+    "objectCount": 11,
+    "overallAccuracy": 68.3,
+    "confidence": 71.2,
+    "durationMs": 358,
+    "timestamp": "2026-07-20T04:25:13.443Z"
+  },
+  {
+    "id": "77faf5f0-837c-49b6-ac9f-925b431b2882",
+    "module": "enhancement",
+    "fileName": "image 2.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 71.3
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 70.9
+      },
+      "edge": {
+        "before": 100,
+        "after": 40.8
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 100
+      },
+      "accuracy": {
+        "before": 74,
+        "after": 59.1
+      },
+      "confidence": {
+        "before": 53.8,
+        "after": 70.7
+      }
+    },
+    "objectCount": null,
+    "overallAccuracy": 59.1,
+    "confidence": 70.7,
+    "durationMs": 323,
+    "timestamp": "2026-07-20T04:24:56.517Z"
+  },
+  {
+    "id": "bb8921be-6e8a-4678-9f44-f9f005919a1a",
+    "module": "enhancement",
+    "fileName": "image 2.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 71.3
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 70.9
+      },
+      "edge": {
+        "before": 100,
+        "after": 40.8
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 100
+      },
+      "accuracy": {
+        "before": 74,
+        "after": 59.1
+      },
+      "confidence": {
+        "before": 53.8,
+        "after": 70.7
+      }
+    },
+    "objectCount": null,
+    "overallAccuracy": 59.1,
+    "confidence": 70.7,
+    "durationMs": 422,
+    "timestamp": "2026-07-20T04:24:33.666Z"
+  },
+  {
+    "id": "692739db-4a06-411b-9083-a4800862c1ac",
+    "module": "classification",
+    "fileName": "WhatsApp Image 2026-07-16 at 3.12.54 PM.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 63.4
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 69.1
+      },
+      "edge": {
+        "before": 100,
+        "after": 10.9
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 100
+      },
+      "accuracy": {
+        "before": 93,
+        "after": 93
+      },
+      "confidence": {
+        "before": 93,
+        "after": 93
+      }
+    },
+    "objectCount": 14,
+    "overallAccuracy": 93,
+    "confidence": 93,
+    "durationMs": 2119,
+    "timestamp": "2026-07-19T16:25:10.825Z"
+  },
+  {
+    "id": "44594555-a150-4cb2-9d91-5baee93ad031",
+    "module": "segmentation",
+    "fileName": "WhatsApp Image 2026-07-16 at 3.12.54 PM.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 63.5
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 62
+      },
+      "edge": {
+        "before": 100,
+        "after": 47.6
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 71.1
+      },
+      "accuracy": {
+        "before": 74,
+        "after": 57.2
+      },
+      "confidence": {
+        "before": 53.8,
+        "after": 85.8
+      }
+    },
+    "objectCount": null,
+    "overallAccuracy": 57.2,
+    "confidence": 85.8,
+    "durationMs": 1673,
+    "timestamp": "2026-07-19T16:24:13.769Z"
+  },
+  {
+    "id": "2a7e2aad-d436-489b-a558-bdef17e9e9e7",
+    "module": "annotation",
+    "fileName": "WhatsApp Image 2026-07-16 at 3.12.54 PM.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 60.9
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 64.3
+      },
+      "edge": {
+        "before": 100,
+        "after": 79.4
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 26.6
+      },
+      "accuracy": {
+        "before": 74,
+        "after": 68.3
+      },
+      "confidence": {
+        "before": 53.8,
+        "after": 71.2
+      }
+    },
+    "objectCount": 11,
+    "overallAccuracy": 68.3,
+    "confidence": 71.2,
+    "durationMs": 1647,
+    "timestamp": "2026-07-19T16:23:58.616Z"
+  },
+  {
+    "id": "dd91affa-e4aa-41db-ad98-a62cbd0ff49a",
+    "module": "enhancement",
+    "fileName": "WhatsApp Image 2026-07-16 at 3.12.54 PM.jpeg",
+    "dims": {
+      "width": 360,
+      "height": 198
+    },
+    "metrics": {
+      "quality": {
+        "before": 56.6,
+        "after": 71.3
+      },
+      "noise": {
+        "before": 77,
+        "after": 73.4
+      },
+      "contrast": {
+        "before": 28.4,
+        "after": 70.9
+      },
+      "edge": {
+        "before": 100,
+        "after": 40.8
+      },
+      "sharpness": {
+        "before": 21.2,
+        "after": 100
+      },
+      "accuracy": {
+        "before": 74,
+        "after": 59.1
+      },
+      "confidence": {
+        "before": 53.8,
+        "after": 70.7
+      }
+    },
+    "objectCount": null,
+    "overallAccuracy": 59.1,
+    "confidence": 70.7,
+    "durationMs": 2119,
+    "timestamp": "2026-07-19T16:23:31.339Z"
+  },
+  {
+    "id": "9c1cd75a-580f-4850-ad06-35e99e569186",
+    "module": "annotation",
+    "fileName": "WhatsApp Image 2026-07-17 at 10.13.19 AM (1).jpeg",
+    "dims": {
+      "width": 360,
+      "height": 186
+    },
+    "metrics": {
+      "quality": {
+        "before": 53.5,
+        "after": 58.4
+      },
+      "noise": {
+        "before": 92.6,
+        "after": 77.3
+      },
+      "contrast": {
+        "before": 15.1,
+        "after": 50.7
+      },
+      "edge": {
+        "before": 100,
+        "after": 86.5
+      },
+      "sharpness": {
+        "before": 6.1,
+        "after": 19
+      },
+      "accuracy": {
+        "before": 72.1,
+        "after": 69.6
+      },
+      "confidence": {
+        "before": 39.7,
+        "after": 63.2
+      }
+    },
+    "objectCount": 7,
+    "overallAccuracy": 69.6,
+    "confidence": 63.2,
+    "durationMs": 2356,
+    "timestamp": "2026-07-17T10:35:47.788Z"
+  }
+]
