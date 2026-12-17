@@ -1,5 +1,181 @@
 [
   {
+    "id": "12c9169d-0393-4c13-bebe-7a0713ab19df",
+    "module": "classification",
+    "fileName": "Screenshot 2026-07-16 145616.png",
+    "dims": {
+      "width": 360,
+      "height": 203
+    },
+    "metrics": {
+      "quality": {
+        "before": 68.4,
+        "after": 62.7
+      },
+      "noise": {
+        "before": 79.5,
+        "after": 82.9
+      },
+      "contrast": {
+        "before": 45.2,
+        "after": 44.1
+      },
+      "edge": {
+        "before": 100,
+        "after": 31.1
+      },
+      "sharpness": {
+        "before": 48.7,
+        "after": 92.7
+      },
+      "accuracy": {
+        "before": 88,
+        "after": 89
+      },
+      "confidence": {
+        "before": 88,
+        "after": 89
+      }
+    },
+    "objectCount": 10,
+    "overallAccuracy": 89,
+    "confidence": 89,
+    "durationMs": 6709,
+    "timestamp": "2026-12-12T15:22:12.622Z"
+  },
+  {
+    "id": "52f697cb-63c6-4cf9-9dc3-e6f5da115f2e",
+    "module": "segmentation",
+    "fileName": "Screenshot 2026-07-16 145616.png",
+    "dims": {
+      "width": 360,
+      "height": 203
+    },
+    "metrics": {
+      "quality": {
+        "before": 68.4,
+        "after": 56.3
+      },
+      "noise": {
+        "before": 79.5,
+        "after": 82.9
+      },
+      "contrast": {
+        "before": 45.2,
+        "after": 47.9
+      },
+      "edge": {
+        "before": 100,
+        "after": 37.2
+      },
+      "sharpness": {
+        "before": 48.7,
+        "after": 57.3
+      },
+      "accuracy": {
+        "before": 81,
+        "after": 48.7
+      },
+      "confidence": {
+        "before": 68.3,
+        "after": 76.3
+      }
+    },
+    "objectCount": null,
+    "overallAccuracy": 48.7,
+    "confidence": 76.3,
+    "durationMs": 1899,
+    "timestamp": "2026-12-12T15:21:40.149Z"
+  },
+  {
+    "id": "64fa4373-aed4-432b-b8f5-d7e5a9e84db7",
+    "module": "annotation",
+    "fileName": "Screenshot 2026-07-16 145616.png",
+    "dims": {
+      "width": 360,
+      "height": 203
+    },
+    "metrics": {
+      "quality": {
+        "before": 68.4,
+        "after": 65.9
+      },
+      "noise": {
+        "before": 79.5,
+        "after": 82.9
+      },
+      "contrast": {
+        "before": 45.2,
+        "after": 49
+      },
+      "edge": {
+        "before": 100,
+        "after": 91.1
+      },
+      "sharpness": {
+        "before": 48.7,
+        "after": 40.5
+      },
+      "accuracy": {
+        "before": 81,
+        "after": 75.9
+      },
+      "confidence": {
+        "before": 68.3,
+        "after": 69.9
+      }
+    },
+    "objectCount": 6,
+    "overallAccuracy": 75.9,
+    "confidence": 69.9,
+    "durationMs": 1430,
+    "timestamp": "2026-12-12T15:21:19.222Z"
+  },
+  {
+    "id": "4ccbc9d9-94cc-4cfe-9286-a6b000c423fa",
+    "module": "enhancement",
+    "fileName": "Screenshot 2026-07-16 145616.png",
+    "dims": {
+      "width": 360,
+      "height": 203
+    },
+    "metrics": {
+      "quality": {
+        "before": 68.4,
+        "after": 66.3
+      },
+      "noise": {
+        "before": 79.5,
+        "after": 82.9
+      },
+      "contrast": {
+        "before": 45.2,
+        "after": 53.5
+      },
+      "edge": {
+        "before": 100,
+        "after": 69.9
+      },
+      "sharpness": {
+        "before": 48.7,
+        "after": 59.1
+      },
+      "accuracy": {
+        "before": 81,
+        "after": 67.8
+      },
+      "confidence": {
+        "before": 68.3,
+        "after": 84.3
+      }
+    },
+    "objectCount": null,
+    "overallAccuracy": 67.8,
+    "confidence": 84.3,
+    "durationMs": 12777,
+    "timestamp": "2026-12-12T15:20:51.615Z"
+  },
+  {
     "id": "72587387-a4b2-47ab-8f84-94853a77035c",
     "module": "enhancement",
     "fileName": "image 2.jpeg",
